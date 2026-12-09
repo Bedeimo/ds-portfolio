@@ -11,3 +11,5 @@ My main goal is to become a robotics engineer and make autonomous systems and ro
 
 The skills I learned for GitHub and portfolio drafting will help me get closer to this goal by giving me a way to build my projects in one place and show them to others. With GitHub, I can keep my code organized, track changes, and document each project over time. This matters a lot for robotics, because autonomous systems need to be constantly tested and recorded. Portfolio drafting helped me present my work clearly and in an organized manner. This will help me present my work to other people, show the tools I used, and explain how I solved the problem.
 
+## Projects:
+Coming soon!
